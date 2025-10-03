@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="img_container">
+      <div class="item"><img src="img1.jpg" alt="" srcset="" /></div>
+      <div class="item"><img src="img2.jpg" alt="" srcset="" /></div>
+      <div class="item"><img src="img3.jpg" alt="" srcset="" /></div>
+      <div class="item"><img src="img4.jpg" alt="" srcset="" /></div>
+      <div class="item"><img src="img5.jpg" alt="" srcset="" /></div>
+    </div>
+    <div class="button">
+    <button onclick="pauseSlider()">Pause</button>
+     <button onclick="resumeSlider()">Resume</button>
+      <button onclick="resetSlider()">Reset</button></div>
+
+
+
+      <section>
+        <p id="text"></p>
+  <button onclick="startTyping()">Restart</button>
+      </section>
+
+    <section class="text_area">
+        <textarea name="texts" id="text_area"></textarea>
+        <p id="time"></p>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
